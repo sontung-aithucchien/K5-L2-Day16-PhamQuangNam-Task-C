@@ -178,7 +178,7 @@ python src/validate_submission.py
 | --- | --- | --- | --- |
 | `2A202603111` | **Phạm Quang Nam** | Nhóm trưởng | Định hướng bài toán, tổng hợp tài liệu nghiên cứu (Core-Set & DINOv2), điều phối tiến độ và trình bày demo |
 | `2A202603071` | **Đào Vũ Ngọc Anh** | Thành viên | Xây dựng pipeline PoC (`prepare_coco_pool.py`, `run_poc.py`, `validate_submission.py`), trích đặc trưng DINOv2 + YOLOv8n, trực quan hóa kết quả và hoàn thiện báo cáo |
-| `2A202603151` | **Trần Đức Hải** | Thành viên | Thu thập, lọc kho 100 ảnh COCO 2017 mở bản quyền, kiểm tra giấy phép và hoàn thiện `data_manifest.csv` |
+| `2A202603151` | **Trần Đức Hải** | Thành viên | Thu thập tài liệu và kho ảnh, lọc kho 100 ảnh COCO 2017 mở, kiểm tra giấy phép và hoàn thiện `data_manifest.csv` |
 | `2A202603053` | **Nguyễn Sơn Tùng** | Thành viên | Kiểm chứng độc lập bằng mắt trên 30 ảnh (`evidence/selected.csv`) và 30 cặp ảnh (`evidence/pairs.csv`), rà soát ca sai và kiểm thử chạy lại |
 
 - **Bước chạy demo nhanh (1 lệnh kiểm tra):** Chạy `python src/run_poc.py` (hoặc `python src/validate_submission.py` để xác nhận tức thì toàn bộ schema và chỉ số) rồi mở `outputs/baseline_grid.png`, `outputs/proposed_grid.png` và `outputs/pairs_review_baseline.png` để giải thích ca trùng lặp ở `baseline` (`coco-006`/`coco-031`, `coco-057`/`coco-063`, `coco-012`/`coco-031`) và ca ngoại lai ở `proposed` (`coco-008`).

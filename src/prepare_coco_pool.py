@@ -30,7 +30,7 @@ GT_META_PATH = ROOT / "data" / "pool_ground_truth.json"
 
 SEED = 16
 RIGHTS_CHECKED_ON = "2026-11-30"
-RIGHTS_CHECKED_BY = "PhamQuangNam"
+RIGHTS_CHECKED_BY = "TranDucHai"
 
 # Open Creative Commons licenses in COCO 2017 that allow sharing with attribution:
 # 4: Attribution License (CC BY 2.0)
