@@ -1,0 +1,23 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "",
+  "track": "C",
+  "status": "draft",
+  "protocol": {
+    "pool": "",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "",
+      "seed": null
+    },
+    "proposed": {
+      "name": "",
+      "seed": null
+    },
+    "split_rule": "",
+    "verification_rule": "",
+    "k": 15,
+    "pair_review_rule": "",
+    "hard_sample_rule": ""
+  }
+}
