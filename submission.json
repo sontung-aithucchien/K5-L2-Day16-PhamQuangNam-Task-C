@@ -1,23 +1,23 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "PhamQuangNam",
   "track": "C",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "coco2017-val-open-license-100-v1",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
+      "name": "Uncertainty-only Top-K (YOLOv8n)",
       "seed": null
     },
     "proposed": {
-      "name": "",
+      "name": "Uncertainty-guided DINOv2 k-Center-Greedy (Core-Set)",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
+    "split_rule": "Cả hai phương pháp chọn đúng K=15 ảnh từ cùng kho pool gồm 100 ảnh COCO 2017 validation có giấy phép mở (CC BY 2.0 / CC BY-SA 2.0), tạo bằng seed=16 theo 7 nhóm bối cảnh mất cân bằng.",
+    "verification_rule": "Kiểm chứng độc lập bằng mắt trên ảnh lưới kết quả để gán nhãn bối cảnh thị giác (scene_id) và đối chiếu nhãn ground-truth COCO (không đưa vào thuật toán) để xác nhận mẫu khó (verified).",
     "k": 15,
-    "pair_review_rule": "",
-    "hard_sample_rule": ""
+    "pair_review_rule": "Lấy cùng số lượng 15 cặp có độ tương đồng cosine DINOv2 cao nhất trong K=15 ảnh của mỗi phương pháp (tổng 30 cặp), sau đó kiểm tra bằng mắt trên ảnh ghép cặp để gán near_duplicate.",
+    "hard_sample_rule": "Ảnh là mẫu khó (verified=true) nếu có ít nhất 6 đối tượng ground-truth, hoặc có ít nhất 2 đối tượng nhỏ (area < 32x32 px), hoặc có nhãn đám đông (iscrowd=1), được xác nhận lại bằng mắt."
   }
 }

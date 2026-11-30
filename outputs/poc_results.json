@@ -1,0 +1,798 @@
+{
+  "pool_size": 100,
+  "k": 15,
+  "baseline": {
+    "k": 15,
+    "unique_scenes": 7,
+    "scene_list": [
+      "baseball-field",
+      "kitchen-dining",
+      "ski-snow",
+      "street-traffic",
+      "surf-ocean",
+      "tennis-court",
+      "train-railway"
+    ],
+    "hard_verified": 13,
+    "hard_rate": 0.8667,
+    "mean_pairwise_cosine": 0.0547,
+    "max_pairwise_cosine": 0.5443,
+    "top15_same_scene_pairs": 9,
+    "top15_near_duplicate_est": 0,
+    "top_pairs": [
+      {
+        "left_id": "coco-010",
+        "right_id": "coco-069",
+        "cosine_sim": 0.5442508459091187
+      },
+      {
+        "left_id": "coco-006",
+        "right_id": "coco-031",
+        "cosine_sim": 0.5351535081863403
+      },
+      {
+        "left_id": "coco-057",
+        "right_id": "coco-063",
+        "cosine_sim": 0.518301248550415
+      },
+      {
+        "left_id": "coco-012",
+        "right_id": "coco-031",
+        "cosine_sim": 0.47577524185180664
+      },
+      {
+        "left_id": "coco-024",
+        "right_id": "coco-069",
+        "cosine_sim": 0.3742876350879669
+      },
+      {
+        "left_id": "coco-010",
+        "right_id": "coco-024",
+        "cosine_sim": 0.26065364480018616
+      },
+      {
+        "left_id": "coco-001",
+        "right_id": "coco-063",
+        "cosine_sim": 0.21840952336788177
+      },
+      {
+        "left_id": "coco-006",
+        "right_id": "coco-012",
+        "cosine_sim": 0.1770431101322174
+      },
+      {
+        "left_id": "coco-032",
+        "right_id": "coco-057",
+        "cosine_sim": 0.16762855648994446
+      },
+      {
+        "left_id": "coco-016",
+        "right_id": "coco-078",
+        "cosine_sim": 0.1537044197320938
+      },
+      {
+        "left_id": "coco-048",
+        "right_id": "coco-078",
+        "cosine_sim": 0.12405441701412201
+      },
+      {
+        "left_id": "coco-039",
+        "right_id": "coco-057",
+        "cosine_sim": 0.12376376986503601
+      },
+      {
+        "left_id": "coco-031",
+        "right_id": "coco-069",
+        "cosine_sim": 0.12037467211484909
+      },
+      {
+        "left_id": "coco-016",
+        "right_id": "coco-069",
+        "cosine_sim": 0.11935456842184067
+      },
+      {
+        "left_id": "coco-016",
+        "right_id": "coco-032",
+        "cosine_sim": 0.11573769152164459
+      }
+    ]
+  },
+  "proposed": {
+    "k": 15,
+    "unique_scenes": 7,
+    "scene_list": [
+      "baseball-field",
+      "kitchen-dining",
+      "ski-snow",
+      "street-traffic",
+      "surf-ocean",
+      "tennis-court",
+      "train-railway"
+    ],
+    "hard_verified": 13,
+    "hard_rate": 0.8667,
+    "mean_pairwise_cosine": 0.0245,
+    "max_pairwise_cosine": 0.1482,
+    "top15_same_scene_pairs": 8,
+    "top15_near_duplicate_est": 0,
+    "top_pairs": [
+      {
+        "left_id": "coco-008",
+        "right_id": "coco-021",
+        "cosine_sim": 0.14818310737609863
+      },
+      {
+        "left_id": "coco-021",
+        "right_id": "coco-057",
+        "cosine_sim": 0.14226511120796204
+      },
+      {
+        "left_id": "coco-039",
+        "right_id": "coco-045",
+        "cosine_sim": 0.13788795471191406
+      },
+      {
+        "left_id": "coco-041",
+        "right_id": "coco-058",
+        "cosine_sim": 0.12952125072479248
+      },
+      {
+        "left_id": "coco-039",
+        "right_id": "coco-057",
+        "cosine_sim": 0.12376376986503601
+      },
+      {
+        "left_id": "coco-008",
+        "right_id": "coco-039",
+        "cosine_sim": 0.12332198023796082
+      },
+      {
+        "left_id": "coco-021",
+        "right_id": "coco-058",
+        "cosine_sim": 0.11960597336292267
+      },
+      {
+        "left_id": "coco-045",
+        "right_id": "coco-062",
+        "cosine_sim": 0.11590500175952911
+      },
+      {
+        "left_id": "coco-039",
+        "right_id": "coco-069",
+        "cosine_sim": 0.11537215113639832
+      },
+      {
+        "left_id": "coco-001",
+        "right_id": "coco-057",
+        "cosine_sim": 0.10708312690258026
+      },
+      {
+        "left_id": "coco-029",
+        "right_id": "coco-069",
+        "cosine_sim": 0.10552128404378891
+      },
+      {
+        "left_id": "coco-001",
+        "right_id": "coco-062",
+        "cosine_sim": 0.10386408120393753
+      },
+      {
+        "left_id": "coco-018",
+        "right_id": "coco-062",
+        "cosine_sim": 0.1019544005393982
+      },
+      {
+        "left_id": "coco-039",
+        "right_id": "coco-062",
+        "cosine_sim": 0.09889662265777588
+      },
+      {
+        "left_id": "coco-021",
+        "right_id": "coco-041",
+        "cosine_sim": 0.09033777564764023
+      }
+    ]
+  },
+  "yolo_details": {
+    "coco-001": {
+      "uncertainty": 0.672,
+      "num_dets": 8,
+      "mean_conf": 0.4061,
+      "low_conf_ratio": 0.75
+    },
+    "coco-002": {
+      "uncertainty": 0.4237,
+      "num_dets": 4,
+      "mean_conf": 0.6525,
+      "low_conf_ratio": 0.5
+    },
+    "coco-003": {
+      "uncertainty": 0.2221,
+      "num_dets": 6,
+      "mean_conf": 0.7225,
+      "low_conf_ratio": 0.1667
+    },
+    "coco-004": {
+      "uncertainty": 0.1424,
+      "num_dets": 3,
+      "mean_conf": 0.7153,
+      "low_conf_ratio": 0.0
+    },
+    "coco-005": {
+      "uncertainty": 0.5763,
+      "num_dets": 7,
+      "mean_conf": 0.4188,
+      "low_conf_ratio": 0.5714
+    },
+    "coco-006": {
+      "uncertainty": 0.6718,
+      "num_dets": 20,
+      "mean_conf": 0.4065,
+      "low_conf_ratio": 0.75
+    },
+    "coco-007": {
+      "uncertainty": 0.0819,
+      "num_dets": 2,
+      "mean_conf": 0.8362,
+      "low_conf_ratio": 0.0
+    },
+    "coco-008": {
+      "uncertainty": 0.5986,
+      "num_dets": 8,
+      "mean_conf": 0.4278,
+      "low_conf_ratio": 0.625
+    },
+    "coco-009": {
+      "uncertainty": 0.3242,
+      "num_dets": 7,
+      "mean_conf": 0.6373,
+      "low_conf_ratio": 0.2857
+    },
+    "coco-010": {
+      "uncertainty": 0.7757,
+      "num_dets": 1,
+      "mean_conf": 0.4487,
+      "low_conf_ratio": 1.0
+    },
+    "coco-011": {
+      "uncertainty": 0.5358,
+      "num_dets": 17,
+      "mean_conf": 0.5166,
+      "low_conf_ratio": 0.5882
+    },
+    "coco-012": {
+      "uncertainty": 0.8054,
+      "num_dets": 26,
+      "mean_conf": 0.3122,
+      "low_conf_ratio": 0.9231
+    },
+    "coco-013": {
+      "uncertainty": 0.3457,
+      "num_dets": 3,
+      "mean_conf": 0.642,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-014": {
+      "uncertainty": 0.3554,
+      "num_dets": 6,
+      "mean_conf": 0.6225,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-015": {
+      "uncertainty": 0.3313,
+      "num_dets": 3,
+      "mean_conf": 0.6707,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-016": {
+      "uncertainty": 0.8464,
+      "num_dets": 7,
+      "mean_conf": 0.3071,
+      "low_conf_ratio": 1.0
+    },
+    "coco-017": {
+      "uncertainty": 0.349,
+      "num_dets": 3,
+      "mean_conf": 0.6354,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-018": {
+      "uncertainty": 0.677,
+      "num_dets": 20,
+      "mean_conf": 0.3961,
+      "low_conf_ratio": 0.75
+    },
+    "coco-019": {
+      "uncertainty": 0.4077,
+      "num_dets": 2,
+      "mean_conf": 0.6846,
+      "low_conf_ratio": 0.5
+    },
+    "coco-020": {
+      "uncertainty": 0.5964,
+      "num_dets": 3,
+      "mean_conf": 0.4739,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-021": {
+      "uncertainty": 0.6485,
+      "num_dets": 10,
+      "mean_conf": 0.403,
+      "low_conf_ratio": 0.7
+    },
+    "coco-022": {
+      "uncertainty": 0.3931,
+      "num_dets": 13,
+      "mean_conf": 0.5985,
+      "low_conf_ratio": 0.3846
+    },
+    "coco-023": {
+      "uncertainty": 0.5117,
+      "num_dets": 7,
+      "mean_conf": 0.5481,
+      "low_conf_ratio": 0.5714
+    },
+    "coco-024": {
+      "uncertainty": 0.6948,
+      "num_dets": 5,
+      "mean_conf": 0.4105,
+      "low_conf_ratio": 0.8
+    },
+    "coco-025": {
+      "uncertainty": 0.5338,
+      "num_dets": 9,
+      "mean_conf": 0.4879,
+      "low_conf_ratio": 0.5556
+    },
+    "coco-026": {
+      "uncertainty": 0.4998,
+      "num_dets": 8,
+      "mean_conf": 0.5005,
+      "low_conf_ratio": 0.5
+    },
+    "coco-027": {
+      "uncertainty": 0.081,
+      "num_dets": 2,
+      "mean_conf": 0.8379,
+      "low_conf_ratio": 0.0
+    },
+    "coco-028": {
+      "uncertainty": 0.4292,
+      "num_dets": 9,
+      "mean_conf": 0.586,
+      "low_conf_ratio": 0.4444
+    },
+    "coco-029": {
+      "uncertainty": 0.6305,
+      "num_dets": 10,
+      "mean_conf": 0.439,
+      "low_conf_ratio": 0.7
+    },
+    "coco-030": {
+      "uncertainty": 0.5353,
+      "num_dets": 5,
+      "mean_conf": 0.5295,
+      "low_conf_ratio": 0.6
+    },
+    "coco-031": {
+      "uncertainty": 0.7954,
+      "num_dets": 31,
+      "mean_conf": 0.3125,
+      "low_conf_ratio": 0.9032
+    },
+    "coco-032": {
+      "uncertainty": 0.7502,
+      "num_dets": 1,
+      "mean_conf": 0.4996,
+      "low_conf_ratio": 1.0
+    },
+    "coco-033": {
+      "uncertainty": 0.3586,
+      "num_dets": 3,
+      "mean_conf": 0.6162,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-034": {
+      "uncertainty": 0.4778,
+      "num_dets": 6,
+      "mean_conf": 0.5444,
+      "low_conf_ratio": 0.5
+    },
+    "coco-035": {
+      "uncertainty": 0.5719,
+      "num_dets": 3,
+      "mean_conf": 0.5229,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-036": {
+      "uncertainty": 0.0781,
+      "num_dets": 2,
+      "mean_conf": 0.8438,
+      "low_conf_ratio": 0.0
+    },
+    "coco-037": {
+      "uncertainty": 0.4363,
+      "num_dets": 9,
+      "mean_conf": 0.5719,
+      "low_conf_ratio": 0.4444
+    },
+    "coco-038": {
+      "uncertainty": 0.4058,
+      "num_dets": 2,
+      "mean_conf": 0.6883,
+      "low_conf_ratio": 0.5
+    },
+    "coco-039": {
+      "uncertainty": 0.8067,
+      "num_dets": 20,
+      "mean_conf": 0.3366,
+      "low_conf_ratio": 0.95
+    },
+    "coco-040": {
+      "uncertainty": 0.4718,
+      "num_dets": 2,
+      "mean_conf": 0.5564,
+      "low_conf_ratio": 0.5
+    },
+    "coco-041": {
+      "uncertainty": 0.5663,
+      "num_dets": 11,
+      "mean_conf": 0.5037,
+      "low_conf_ratio": 0.6364
+    },
+    "coco-042": {
+      "uncertainty": 0.6045,
+      "num_dets": 6,
+      "mean_conf": 0.4578,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-043": {
+      "uncertainty": 0.6014,
+      "num_dets": 5,
+      "mean_conf": 0.3971,
+      "low_conf_ratio": 0.6
+    },
+    "coco-044": {
+      "uncertainty": 0.5895,
+      "num_dets": 3,
+      "mean_conf": 0.4876,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-045": {
+      "uncertainty": 0.5533,
+      "num_dets": 8,
+      "mean_conf": 0.5184,
+      "low_conf_ratio": 0.625
+    },
+    "coco-046": {
+      "uncertainty": 0.1479,
+      "num_dets": 2,
+      "mean_conf": 0.7043,
+      "low_conf_ratio": 0.0
+    },
+    "coco-047": {
+      "uncertainty": 0.1014,
+      "num_dets": 2,
+      "mean_conf": 0.7972,
+      "low_conf_ratio": 0.0
+    },
+    "coco-048": {
+      "uncertainty": 0.7149,
+      "num_dets": 5,
+      "mean_conf": 0.3702,
+      "low_conf_ratio": 0.8
+    },
+    "coco-049": {
+      "uncertainty": 0.5912,
+      "num_dets": 3,
+      "mean_conf": 0.4842,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-050": {
+      "uncertainty": 0.1217,
+      "num_dets": 5,
+      "mean_conf": 0.7565,
+      "low_conf_ratio": 0.0
+    },
+    "coco-051": {
+      "uncertainty": 0.65,
+      "num_dets": 14,
+      "mean_conf": 0.4143,
+      "low_conf_ratio": 0.7143
+    },
+    "coco-052": {
+      "uncertainty": 0.188,
+      "num_dets": 11,
+      "mean_conf": 0.7149,
+      "low_conf_ratio": 0.0909
+    },
+    "coco-053": {
+      "uncertainty": 0.4829,
+      "num_dets": 11,
+      "mean_conf": 0.5797,
+      "low_conf_ratio": 0.5455
+    },
+    "coco-054": {
+      "uncertainty": 0.2637,
+      "num_dets": 6,
+      "mean_conf": 0.6393,
+      "low_conf_ratio": 0.1667
+    },
+    "coco-055": {
+      "uncertainty": 0.1045,
+      "num_dets": 2,
+      "mean_conf": 0.791,
+      "low_conf_ratio": 0.0
+    },
+    "coco-056": {
+      "uncertainty": 0.585,
+      "num_dets": 3,
+      "mean_conf": 0.4966,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-057": {
+      "uncertainty": 0.8917,
+      "num_dets": 3,
+      "mean_conf": 0.2166,
+      "low_conf_ratio": 1.0
+    },
+    "coco-058": {
+      "uncertainty": 0.4883,
+      "num_dets": 8,
+      "mean_conf": 0.5235,
+      "low_conf_ratio": 0.5
+    },
+    "coco-059": {
+      "uncertainty": 0.3384,
+      "num_dets": 3,
+      "mean_conf": 0.6566,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-060": {
+      "uncertainty": 0.475,
+      "num_dets": 2,
+      "mean_conf": 0.5499,
+      "low_conf_ratio": 0.5
+    },
+    "coco-061": {
+      "uncertainty": 0.4082,
+      "num_dets": 18,
+      "mean_conf": 0.5725,
+      "low_conf_ratio": 0.3889
+    },
+    "coco-062": {
+      "uncertainty": 0.6138,
+      "num_dets": 10,
+      "mean_conf": 0.4724,
+      "low_conf_ratio": 0.7
+    },
+    "coco-063": {
+      "uncertainty": 0.8486,
+      "num_dets": 12,
+      "mean_conf": 0.3028,
+      "low_conf_ratio": 1.0
+    },
+    "coco-064": {
+      "uncertainty": 0.4806,
+      "num_dets": 4,
+      "mean_conf": 0.5387,
+      "low_conf_ratio": 0.5
+    },
+    "coco-065": {
+      "uncertainty": 0.2963,
+      "num_dets": 4,
+      "mean_conf": 0.6574,
+      "low_conf_ratio": 0.25
+    },
+    "coco-066": {
+      "uncertainty": 0.083,
+      "num_dets": 2,
+      "mean_conf": 0.834,
+      "low_conf_ratio": 0.0
+    },
+    "coco-067": {
+      "uncertainty": 0.1045,
+      "num_dets": 1,
+      "mean_conf": 0.791,
+      "low_conf_ratio": 0.0
+    },
+    "coco-068": {
+      "uncertainty": 0.0505,
+      "num_dets": 2,
+      "mean_conf": 0.8991,
+      "low_conf_ratio": 0.0
+    },
+    "coco-069": {
+      "uncertainty": 0.7969,
+      "num_dets": 3,
+      "mean_conf": 0.4062,
+      "low_conf_ratio": 1.0
+    },
+    "coco-070": {
+      "uncertainty": 0.0814,
+      "num_dets": 2,
+      "mean_conf": 0.8371,
+      "low_conf_ratio": 0.0
+    },
+    "coco-071": {
+      "uncertainty": 0.5847,
+      "num_dets": 3,
+      "mean_conf": 0.4973,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-072": {
+      "uncertainty": 0.2133,
+      "num_dets": 6,
+      "mean_conf": 0.7401,
+      "low_conf_ratio": 0.1667
+    },
+    "coco-073": {
+      "uncertainty": 0.6695,
+      "num_dets": 27,
+      "mean_conf": 0.4017,
+      "low_conf_ratio": 0.7407
+    },
+    "coco-074": {
+      "uncertainty": 0.3903,
+      "num_dets": 5,
+      "mean_conf": 0.6195,
+      "low_conf_ratio": 0.4
+    },
+    "coco-075": {
+      "uncertainty": 0.1245,
+      "num_dets": 1,
+      "mean_conf": 0.751,
+      "low_conf_ratio": 0.0
+    },
+    "coco-076": {
+      "uncertainty": 0.1603,
+      "num_dets": 3,
+      "mean_conf": 0.6794,
+      "low_conf_ratio": 0.0
+    },
+    "coco-077": {
+      "uncertainty": 0.6153,
+      "num_dets": 10,
+      "mean_conf": 0.4693,
+      "low_conf_ratio": 0.7
+    },
+    "coco-078": {
+      "uncertainty": 0.6716,
+      "num_dets": 18,
+      "mean_conf": 0.379,
+      "low_conf_ratio": 0.7222
+    },
+    "coco-079": {
+      "uncertainty": 0.5352,
+      "num_dets": 18,
+      "mean_conf": 0.4851,
+      "low_conf_ratio": 0.5556
+    },
+    "coco-080": {
+      "uncertainty": 0.5233,
+      "num_dets": 11,
+      "mean_conf": 0.4988,
+      "low_conf_ratio": 0.5455
+    },
+    "coco-081": {
+      "uncertainty": 0.064,
+      "num_dets": 1,
+      "mean_conf": 0.872,
+      "low_conf_ratio": 0.0
+    },
+    "coco-082": {
+      "uncertainty": 0.4337,
+      "num_dets": 14,
+      "mean_conf": 0.5612,
+      "low_conf_ratio": 0.4286
+    },
+    "coco-083": {
+      "uncertainty": 0.5299,
+      "num_dets": 22,
+      "mean_conf": 0.5311,
+      "low_conf_ratio": 0.5909
+    },
+    "coco-084": {
+      "uncertainty": 0.4707,
+      "num_dets": 13,
+      "mean_conf": 0.5971,
+      "low_conf_ratio": 0.5385
+    },
+    "coco-085": {
+      "uncertainty": 0.3306,
+      "num_dets": 3,
+      "mean_conf": 0.6722,
+      "low_conf_ratio": 0.3333
+    },
+    "coco-086": {
+      "uncertainty": 0.5737,
+      "num_dets": 2,
+      "mean_conf": 0.3526,
+      "low_conf_ratio": 0.5
+    },
+    "coco-087": {
+      "uncertainty": 0.6415,
+      "num_dets": 18,
+      "mean_conf": 0.4392,
+      "low_conf_ratio": 0.7222
+    },
+    "coco-088": {
+      "uncertainty": 0.3362,
+      "num_dets": 14,
+      "mean_conf": 0.6134,
+      "low_conf_ratio": 0.2857
+    },
+    "coco-089": {
+      "uncertainty": 0.5884,
+      "num_dets": 3,
+      "mean_conf": 0.4899,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-090": {
+      "uncertainty": 0.6439,
+      "num_dets": 3,
+      "mean_conf": 0.3788,
+      "low_conf_ratio": 0.6667
+    },
+    "coco-091": {
+      "uncertainty": 0.5977,
+      "num_dets": 8,
+      "mean_conf": 0.4296,
+      "low_conf_ratio": 0.625
+    },
+    "coco-092": {
+      "uncertainty": 0.6383,
+      "num_dets": 19,
+      "mean_conf": 0.4076,
+      "low_conf_ratio": 0.6842
+    },
+    "coco-093": {
+      "uncertainty": 0.6331,
+      "num_dets": 7,
+      "mean_conf": 0.4481,
+      "low_conf_ratio": 0.7143
+    },
+    "coco-094": {
+      "uncertainty": 0.4789,
+      "num_dets": 2,
+      "mean_conf": 0.5421,
+      "low_conf_ratio": 0.5
+    },
+    "coco-095": {
+      "uncertainty": 0.4302,
+      "num_dets": 22,
+      "mean_conf": 0.5487,
+      "low_conf_ratio": 0.4091
+    },
+    "coco-096": {
+      "uncertainty": 0.055,
+      "num_dets": 1,
+      "mean_conf": 0.8901,
+      "low_conf_ratio": 0.0
+    },
+    "coco-097": {
+      "uncertainty": 0.488,
+      "num_dets": 9,
+      "mean_conf": 0.4683,
+      "low_conf_ratio": 0.4444
+    },
+    "coco-098": {
+      "uncertainty": 0.5091,
+      "num_dets": 2,
+      "mean_conf": 0.4819,
+      "low_conf_ratio": 0.5
+    },
+    "coco-099": {
+      "uncertainty": 0.3622,
+      "num_dets": 11,
+      "mean_conf": 0.6392,
+      "low_conf_ratio": 0.3636
+    },
+    "coco-100": {
+      "uncertainty": 0.3084,
+      "num_dets": 13,
+      "mean_conf": 0.6908,
+      "low_conf_ratio": 0.3077
+    }
+  }
+}
